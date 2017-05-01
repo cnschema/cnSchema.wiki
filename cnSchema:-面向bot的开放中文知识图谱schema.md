@@ -2,7 +2,7 @@
 
 2017.03.29 杭州
 
-cnSchema目前是Open KG的一个工作组，目标就是设计schema，支持开放中文知识图谱应用落地。我们关注的schema就是中文知识图谱中使用的词汇集、数据字典。从下图的实体数据中可以看到，在发布和使用开放数据中schema定义了实体的分类、属性和数据结构，是数据接口的关键部分。数据发布者可以通过schema说明“我有什么数据” ，例如实体分多少类别，每种实体分别具备哪些属性和结构。数据使用者也可以通过schema提出“我要什么数据”，例如需要哪些类型的实体，某种实体必须具备哪些属性。
+cnSchema是Open KG正在努力的一个方向，其目标就是通过复用与设计schema，支持开放中文知识图谱应用落地。这里的schema就是中文知识图谱中使用的词汇集、数据字典。从下图的实体数据中可以看到，在发布和使用开放数据中schema定义了实体的分类、属性和数据结构，是数据接口的关键部分。数据发布者可以通过schema说明“我有什么数据” ，例如实体分多少类别，每种实体分别具备哪些属性和结构。数据使用者也可以通过schema提出“我要什么数据”，例如需要哪些类型的实体，某种实体必须具备哪些属性。
 
 ![schemaorg-example](https://cloud.githubusercontent.com/assets/638605/25468436/b3cda6f4-2aca-11e7-901d-dca2acf60fe4.png)
 <br/>
@@ -21,7 +21,7 @@ cnSchema目前是Open KG的一个工作组，目标就是设计schema，支持�
 应用落地。开放中文知识图谱天生就是一个庞大的生态体系，需要有合理的方法实现成本分摊，保障数据发布者的权益，支持大家快速应用落地并实现可衡量的价值。
 
 
-cnSchema工作组正处于筹备阶段，几个代表性的工作包括（1）schemaorg的国内镜像与中文翻译，（2）中文知识图谱核心概念的schema梳理与举例，（3）schema设计原则与工具的推荐，（4）音乐，饮食，佛学等垂直领域以及通用百科在Bot中应用落地。更多的项目会在GITHUB上讨论并推进（ https://github.com/cnschema/cnschema ）。 欢迎对知识图谱schema感兴趣的同仁加入我们，共同为为建设OpenKG倡导的开放中文知识图谱添砖加瓦。 
+cnSchema的工作正处于筹备阶段，几个代表性的工作包括（1）schemaorg的国内镜像与中文翻译，（2）中文知识图谱核心概念的schema梳理与举例，（3）schema设计原则与工具的推荐，（4）音乐，饮食，佛学等垂直领域以及通用百科在Bot中应用落地。更多的项目会在GITHUB上讨论并推进（ https://github.com/cnschema/cnschema ）。 欢迎对知识图谱schema感兴趣的同仁加入我们，共同为为建设OpenKG倡导的开放中文知识图谱添砖加瓦。 
 
 参考资料
 * 【1】Tim Berners-Lee, Jim Hendler, and Ora Lassila, "The Semantic Web," Scientific American, May 2001, pp. 34–43.	
