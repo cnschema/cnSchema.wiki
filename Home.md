@@ -1,2 +1,2 @@
 文章
-* [cnSchema集结号](cnSchema:-面向bot的开放中文知识图谱schema)
+* [cnSchema集结号](https://github.com/cnschema/cnschema/wiki/cnSchema:-%E9%9D%A2%E5%90%91bot%E7%9A%84%E5%BC%80%E6%94%BE%E4%B8%AD%E6%96%87%E7%9F%A5%E8%AF%86%E5%9B%BE%E8%B0%B1schema)
