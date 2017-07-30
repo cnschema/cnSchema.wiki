@@ -1,0 +1,1 @@
+CNSchema：开放知识图谱的Schema
