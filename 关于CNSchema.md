@@ -8,9 +8,4 @@ CNSchema是完全开放的，有关它的讨论也是完全公开的。
 
 CNSchema得到Schema.Org的负责人R.V. Guha和Dan Brickley的指导和支持。
 
-# CNSchema工作委员会
-## 第一任负责人
-## 委员会成员
-
-
-# CNSchema贡献者列表
+# CNSchema1.0贡献者列表
