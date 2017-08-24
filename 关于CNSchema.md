@@ -17,6 +17,7 @@ CNSchema.org是由清华大学、浙江大学，北京大学、复旦大学、�
 * 肖仰华   复旦大学
 * 鲍捷    文因互联科技
 * 曾毅    中科院自动化所
+* Jeff Pan University of Aberdeen
 
 ## CNSchema贡献者
 * 邹磊   
