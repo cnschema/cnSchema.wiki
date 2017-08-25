@@ -3,4 +3,4 @@
 
 介绍
 * [关于cnSchema](https://github.com/cnschema/cnschema/wiki/%E5%85%B3%E4%BA%8EcnSchema)
-* [FAQ常见问题](https://github.com/cnschema/cnschema/wiki/%E5%85%B3%E4%BA%8EcnSchema)
+* [FAQ常见问题](https://github.com/cnschema/cnschema/wiki/FAQ%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)
