@@ -1,6 +1,6 @@
 ## 文章
 * [cnSchema集结号](https://github.com/cnschema/cnschema/wiki/cnSchema:-%E9%9D%A2%E5%90%91bot%E7%9A%84%E5%BC%80%E6%94%BE%E4%B8%AD%E6%96%87%E7%9F%A5%E8%AF%86%E5%9B%BE%E8%B0%B1schema)
-* [本体101(翻译)]()
+* [本体开发101：创建您第一个本体的指南(翻译)](https://github.com/cnschema/cnSchema/wiki/%E6%9C%AC%E4%BD%93%E5%BC%80%E5%8F%91101%EF%BC%9A%E5%88%9B%E5%BB%BA%E6%82%A8%E7%AC%AC%E4%B8%80%E4%B8%AA%E6%9C%AC%E4%BD%93%E7%9A%84%E6%8C%87%E5%8D%97%EF%BC%88%E7%BF%BB%E8%AF%91%EF%BC%89)
 
 ## 介绍
 * [关于cnSchema](https://github.com/cnschema/cnschema/wiki/%E5%85%B3%E4%BA%8EcnSchema)
